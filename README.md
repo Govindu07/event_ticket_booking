@@ -65,6 +65,12 @@ The suite cleans up its own test records; it does not reset or drop the database
 
 # Evently — Event Ticket Booking Frontend
 
+## Screenshots
+
+### Homepage
+
+![Event Ticket Booking Homepage](./screenshots/event_ticket_booking.png)
+
 React single-page application for the Event Ticket Booking System assessment.
 
 ## Requirements
